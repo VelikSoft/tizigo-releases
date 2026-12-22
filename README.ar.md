@@ -28,16 +28,16 @@
 
 ## macOS
 
-**الإصدار 1.24.6 (444)**
+**الإصدار 1.24.7 (448)**
 
-### [تنزيل إصدار macOS — Intel وApple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
+### [تنزيل إصدار macOS — Intel وApple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/TiziGo-Mac-1.24.7-448-universal.zip)
 
 يلزم macOS 13 أو أحدث. حزمة شاملة واحدة لـ Intel وApple Silicon.
 فك ضغط ZIP وانقل TiziGo إلى التطبيقات. التطبيق موقّع باستخدام Developer ID وموثّق من Apple.
 
 ---
 
-[تفاصيل الإصدار ومصادر GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [قيم التحقق SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [كل الإصدارات](https://github.com/VelikSoft/tizigo-releases/releases)
+[تفاصيل الإصدار ومصادر GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.7-build-448) · [قيم التحقق SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/SHA256SUMS.txt) · [كل الإصدارات](https://github.com/VelikSoft/tizigo-releases/releases)
 
 يمكن تنزيل الملفات دون تسجيل الدخول إلى GitHub.
 
@@ -80,16 +80,16 @@ Windows 10 (сборка 14393) и новее, x64. Обновление от 23
 
 ## macOS
 
-**Версия 1.24.6 (444)**
+**Версия 1.24.7 (448)**
 
-### [Скачать для macOS — Intel и Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
+### [Скачать для macOS — Intel и Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/TiziGo-Mac-1.24.7-448-universal.zip)
 
 macOS 13 и новее. Один универсальный пакет для Intel и Apple Silicon.
 Распакуйте ZIP и перенесите TiziGo в «Программы». Приложение подписано Developer ID и прошло нотариализацию Apple.
 
 ---
 
-[Сведения о выпуске и исходники GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Контрольные суммы SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Все выпуски](https://github.com/VelikSoft/tizigo-releases/releases)
+[Сведения о выпуске и исходники GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.7-build-448) · [Контрольные суммы SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/SHA256SUMS.txt) · [Все выпуски](https://github.com/VelikSoft/tizigo-releases/releases)
 
 Скачать файлы можно без входа в GitHub.
 
