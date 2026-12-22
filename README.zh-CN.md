@@ -17,14 +17,14 @@
 
 ## Windows
 
-**版本 1.24.45 (205)**
+**版本 1.24.46 (206)**
 
-### [下载 Windows x64 安装程序](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
+### [下载 Windows x64 安装程序](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/TiziGo-Setup-1.24.46-build-206-x64.exe)
 
-需要 Windows 10（内部版本 14393）或更高版本，x64。更新于 2026 年 12 月 10 日。
+需要 Windows 10（内部版本 14393）或更高版本，x64。更新于 2026 年 12 月 23 日。
 运行下载的 EXE。VPN 需要管理员权限。安装程序目前没有发布者数字签名。
 
-[Windows 安装程序校验值 (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
+[Windows 安装程序校验值 (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/SHA256SUMS-206.txt)
 
 ## macOS
 
@@ -69,14 +69,14 @@ Android 7.0 и новее. Один APK для всех телефонов и п
 
 ## Windows
 
-**Версия 1.24.45 (205)**
+**Версия 1.24.46 (206)**
 
-### [Скачать установщик Windows x64](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
+### [Скачать установщик Windows x64](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/TiziGo-Setup-1.24.46-build-206-x64.exe)
 
-Windows 10 (сборка 14393) и новее, x64. Обновление от 10.12.2026.
+Windows 10 (сборка 14393) и новее, x64. Обновление от 23.12.2026.
 Запустите скачанный EXE. Для VPN нужны права администратора. Установщик пока без цифровой подписи издателя.
 
-[Контрольная сумма Windows EXE (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
+[Контрольная сумма Windows EXE (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/SHA256SUMS-206.txt)
 
 ## macOS
 
