@@ -28,16 +28,16 @@ Exécutez le fichier EXE téléchargé. Le VPN exige les droits administrateur. 
 
 ## macOS
 
-**Version 1.24.7 (448)**
+**Version 1.24.9 (450)**
 
-### [Télécharger pour macOS — Intel et Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/TiziGo-Mac-1.24.7-448-universal.zip)
+### [Télécharger pour macOS — Intel et Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.9-build-450/TiziGo-Mac-1.24.9-450-universal.zip)
 
 macOS 13 ou version ultérieure. Un paquet universel pour Intel et Apple Silicon.
 Décompressez le ZIP et déplacez TiziGo dans Applications. L’application est signée avec Developer ID et notariée par Apple.
 
 ---
 
-[Détails de la version et sources GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.7-build-448) · [Sommes SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/SHA256SUMS.txt) · [Toutes les versions](https://github.com/VelikSoft/tizigo-releases/releases)
+[Détails de la version et sources GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.9-build-450) · [Sommes SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.9-build-450/SHA256SUMS.txt) · [Toutes les versions](https://github.com/VelikSoft/tizigo-releases/releases)
 
 Aucune connexion à GitHub n’est nécessaire pour télécharger les fichiers.
 
@@ -80,16 +80,16 @@ Windows 10 (сборка 14393) и новее, x64. Обновление от 23
 
 ## macOS
 
-**Версия 1.24.7 (448)**
+**Версия 1.24.9 (450)**
 
-### [Скачать для macOS — Intel и Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/TiziGo-Mac-1.24.7-448-universal.zip)
+### [Скачать для macOS — Intel и Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.9-build-450/TiziGo-Mac-1.24.9-450-universal.zip)
 
 macOS 13 и новее. Один универсальный пакет для Intel и Apple Silicon.
 Распакуйте ZIP и перенесите TiziGo в «Программы». Приложение подписано Developer ID и прошло нотариализацию Apple.
 
 ---
 
-[Сведения о выпуске и исходники GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.7-build-448) · [Контрольные суммы SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.7-build-448/SHA256SUMS.txt) · [Все выпуски](https://github.com/VelikSoft/tizigo-releases/releases)
+[Сведения о выпуске и исходники GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.9-build-450) · [Контрольные суммы SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.9-build-450/SHA256SUMS.txt) · [Все выпуски](https://github.com/VelikSoft/tizigo-releases/releases)
 
 Скачать файлы можно без входа в GitHub.
 
