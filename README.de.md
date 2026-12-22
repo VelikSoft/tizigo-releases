@@ -17,14 +17,14 @@ Wenn TiziGo aus Google Play installiert wurde, aktualisieren Sie es dort: Die Go
 
 ## Windows
 
-**Version 1.24.45 (205)**
+**Version 1.24.46 (206)**
 
-### [Windows-x64-Installationsdatei herunterladen](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
+### [Windows-x64-Installationsdatei herunterladen](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/TiziGo-Setup-1.24.46-build-206-x64.exe)
 
-Windows 10 (Build 14393) oder neuer, x64. Aktualisiert am 10. Dezember 2026.
+Windows 10 (Build 14393) oder neuer, x64. Aktualisiert am 23. Dezember 2026.
 Starten Sie die heruntergeladene EXE. Für das VPN sind Administratorrechte erforderlich. Die Installationsdatei hat derzeit keine digitale Herausgebersignatur.
 
-[Prüfsumme des Windows-Installers (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
+[Prüfsumme des Windows-Installers (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/SHA256SUMS-206.txt)
 
 ## macOS
 
@@ -69,14 +69,14 @@ Android 7.0 и новее. Один APK для всех телефонов и п
 
 ## Windows
 
-**Версия 1.24.45 (205)**
+**Версия 1.24.46 (206)**
 
-### [Скачать установщик Windows x64](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
+### [Скачать установщик Windows x64](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/TiziGo-Setup-1.24.46-build-206-x64.exe)
 
-Windows 10 (сборка 14393) и новее, x64. Обновление от 10.12.2026.
+Windows 10 (сборка 14393) и новее, x64. Обновление от 23.12.2026.
 Запустите скачанный EXE. Для VPN нужны права администратора. Установщик пока без цифровой подписи издателя.
 
-[Контрольная сумма Windows EXE (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
+[Контрольная сумма Windows EXE (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.46-build-206/SHA256SUMS-206.txt)
 
 ## macOS
 
